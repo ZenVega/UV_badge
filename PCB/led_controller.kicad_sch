@@ -1591,12 +1591,6 @@
 		(uuid "18b28c14-eca3-44d7-a06c-e9a2b2629aed")
 	)
 	(junction
-		(at 64.77 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1bc4be95-cfcf-4836-a06a-3144213a4f71")
-	)
-	(junction
 		(at 229.87 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2684,16 +2678,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 33.02) (xy 64.77 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1f115a3-3217-4a4a-b257-9da5d363fa52")
-	)
-	(wire
-		(pts
 			(xy 100.33 171.45) (xy 85.09 171.45)
 		)
 		(stroke
@@ -2835,7 +2819,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2915,7 +2899,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3073,7 +3057,7 @@
 				)
 			)
 		)
-		(property "Value" "KPA-3010SURCK"
+		(property "Value" "KPA-3010SECK"
 			(at 135.5725 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3165,7 +3149,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "20k"
 			(at 67.31 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3764,6 +3748,95 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 59.69 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aee40f17-d1d6-4d7c-abfa-e68cfd8842dd")
+		(property "Reference" "#PWR024"
+			(at 59.69 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 59.69 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 59.69 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e3fb671-9139-4552-8a77-a46b17b31b32")
+		)
+		(instances
+			(project "UV_badge"
+				(path "/510c3167-274e-48e8-bc0f-ce517acc7f9d/c13bce2c-c64f-4126-ad9a-b7d870433f01"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 64.77 35.56) (xy 59.69 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "257a09e1-3580-43a3-90a2-8b269b1ff041")
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 137.16 72.39 0)
 		(unit 1)
@@ -3785,7 +3858,7 @@
 				)
 			)
 		)
-		(property "Value" "KPA-3010SURCK"
+		(property "Value" "KPA-3010SYCK"
 			(at 135.5725 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3876,7 +3949,7 @@
 				)
 			)
 		)
-		(property "Value" "KPA-3010SURCK"
+		(property "Value" "KPA-3010SYCK"
 			(at 135.5725 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4256,7 +4329,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 62.23 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4582,7 +4655,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "10k"
 			(at 62.23 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4777,7 +4850,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,7 +4930,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5063,7 +5136,7 @@
 				)
 			)
 		)
-		(property "Value" "KPA-3010SECK"
+		(property "Value" "KPA-3010SURCK"
 			(at 135.5725 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5311,7 +5384,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5448,8 +5521,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 64.77 182.88 0)
+		(lib_id "power:+5V")
+		(at 64.77 182.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5470,7 +5543,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "+5V"
 			(at 64.77 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5629,7 +5702,7 @@
 				)
 			)
 		)
-		(property "Value" "KPA-3010SYCK"
+		(property "Value" "KPA-3010SURCK"
 			(at 135.5725 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,7 +6198,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6405,7 +6478,7 @@
 				)
 			)
 		)
-		(property "Value" "KPA-3010SYCK"
+		(property "Value" "KPA-3010SURCK"
 			(at 135.5725 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6497,7 +6570,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "4.7k"
 			(at 67.31 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6578,7 +6651,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7019,7 +7092,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "270"
 			(at 121.92 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)

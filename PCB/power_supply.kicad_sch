@@ -1957,12 +1957,6 @@
 		(uuid "279c4072-f31c-40a3-a72d-c48bf03e6638")
 	)
 	(junction
-		(at 142.24 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "329d62e0-ef58-4378-a094-518557a31565")
-	)
-	(junction
 		(at 148.59 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2003,12 +1997,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a7c4450-364d-4f1d-a0ea-9678ea775dae")
-	)
-	(junction
-		(at 124.46 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d7589b50-f042-4c34-a10d-2f25f4e8e78d")
 	)
 	(junction
 		(at 152.4 77.47)
@@ -2224,16 +2212,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 68.58) (xy 142.24 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94155703-c67a-4150-bb76-c7080a37d1b9")
-	)
-	(wire
-		(pts
 			(xy 105.41 83.82) (xy 116.84 83.82)
 		)
 		(stroke
@@ -2291,16 +2269,6 @@
 			(type default)
 		)
 		(uuid "dc4f71e3-b711-42b8-9893-3d8cc315b327")
-	)
-	(wire
-		(pts
-			(xy 128.27 68.58) (xy 124.46 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dec05de0-239c-40d3-9235-5b7e1fd4e3ae")
 	)
 	(wire
 		(pts
@@ -2631,7 +2599,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "2xAAA"
 			(at 101.092 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2642,7 +2610,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "UV_badge:C964829_BAT-SMD_MY-2032-05-R"
+		(property "Footprint" "UV_badge:BAT_JST_PH_S2B-SM4_SolderPads"
 			(at 105.41 77.216 90)
 			(hide yes)
 			(show_name no)
@@ -2718,86 +2686,6 @@
 			(project "UV_badge"
 				(path "/510c3167-274e-48e8-bc0f-ce517acc7f9d/31fe11dc-c780-463d-b2c9-9ca8c0ac4f4e"
 					(reference "BT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 133.35 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "37179a9d-7703-424d-88af-037f5b87bb28")
-		(property "Reference" "SW4"
-			(at 133.35 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 133.35 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx73PSMTR"
-			(at 133.35 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
-			(at 133.35 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 133.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "877196a3-1894-46db-933b-6f973f59c98b")
-		)
-		(pin "2"
-			(uuid "dd06635b-27ca-404f-bc6f-3b1d7c4f0dc7")
-		)
-		(instances
-			(project "UV_badge"
-				(path "/510c3167-274e-48e8-bc0f-ce517acc7f9d/31fe11dc-c780-463d-b2c9-9ca8c0ac4f4e"
-					(reference "SW4")
 					(unit 1)
 				)
 			)
