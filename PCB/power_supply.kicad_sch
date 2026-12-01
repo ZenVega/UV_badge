@@ -1393,7 +1393,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
+		(symbol "power:+BATT"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1418,7 +1418,7 @@
 					)
 				)
 			)
-			(property "Value" "+3.3V"
+			(property "Value" "+BATT"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1450,7 +1450,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(property "Description" "Power symbol creates a global label with name \"+BATT\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1461,7 +1461,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "global power"
+			(property "ki_keywords" "global power battery"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1472,7 +1472,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_0_1"
+			(symbol "+BATT_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1510,7 +1510,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_1_1"
+			(symbol "+BATT_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -2928,7 +2928,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
+		(lib_id "power:+BATT")
 		(at 105.41 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -2950,7 +2950,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+BATT"
 			(at 105.41 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2982,7 +2982,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
 			(at 105.41 67.31 0)
 			(hide yes)
 			(show_name no)

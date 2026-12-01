@@ -1991,7 +1991,7 @@
 				)
 			)
 		)
-		(property "Value" "LMV321"
+		(property "Value" "LMV321AIDBVR"
 			(at 134.62 72.3198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2013,7 +2013,18 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmv321a.pdf"
+			(at 124.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LMV321AIDBVR"
 			(at 124.46 76.2 0)
 			(hide yes)
 			(show_name no)
