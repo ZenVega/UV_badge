@@ -20,7 +20,6 @@
 "RV1","1","10k","","","","","${EXCLUDE_FROM_POS_FILES}","Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical",""
 "RV2","1","20k","","","","","${EXCLUDE_FROM_POS_FILES}","Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical",""
 "SW3","1","SW_Push","","","","","${EXCLUDE_FROM_POS_FILES}","UV_badge:C318938_SW-SMD_L6_0-W3_3-LS8_0_TS-1101-C-W","https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
-"TP1,TP2","2","TestPoint","","","","","${EXCLUDE_FROM_POS_FILES}","TestPoint:TestPoint_Keystone_5000-5004_Miniature",""
 "U1,U3","2","LM339","","","","","${EXCLUDE_FROM_POS_FILES}","Package_SO:SO-14_3.9x8.65mm_P1.27mm","https://www.st.com/resource/en/datasheet/lm139.pdf"
 "U2","1","LMV321AIDBVR","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-23-5_HandSoldering","https://www.ti.com/lit/ds/symlink/lmv321a.pdf"
 "U4","1","MT3608","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-23-6_Handsoldering",""
